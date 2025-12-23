@@ -14,6 +14,6 @@ class GlucoseViewModelFactory(
                 GlucoseRepository(database.glucoseDao())
             ) as T
         }
-        throw IllegalArgumentException("Unknown ViewModel")
+        throw IllegalArgumentException("Unknown ViewModel")//uvi
     }
 }
