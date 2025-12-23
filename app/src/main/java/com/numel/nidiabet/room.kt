@@ -7,9 +7,10 @@ object DatabaseProvider {
 
     fun provide(context: Context): AppDatabase =
         Room.databaseBuilder(
-                context,
-                AppDatabase::class.java,
-                "glucose_db"
-            ).fallbackToDestructiveMigration(false)
+            context.applicationContext,
+            AppDatabase::class.java,
+            "glucose_db"
+        )
+            .fallbackToDestructiveMigration(false)
             .build()
 }

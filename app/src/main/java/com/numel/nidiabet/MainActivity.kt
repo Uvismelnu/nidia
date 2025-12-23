@@ -12,6 +12,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         val database = DatabaseProvider.provide(this)
+
         val viewModel = ViewModelProvider(
             this,
             GlucoseViewModelFactory(database)
